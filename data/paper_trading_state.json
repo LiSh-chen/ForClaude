@@ -4,33 +4,33 @@
     "calendar_spread": {
       "status": "flat",
       "last_realized_pnl_points": -0.0,
-      "as_of": "2026-12-14"
+      "as_of": "2026-12-15"
     },
     "low_vol_buyhold": {
       "status": "flat",
-      "as_of": "2026-12-14"
+      "as_of": "2026-12-15"
     },
     "og": {
       "status": "flat",
-      "last_checked_date": "2026-12-14",
-      "as_of": "2026-12-14",
-      "last_trade_date": "2026-12-14",
-      "last_realized_pnl_points": -170.0
+      "last_checked_date": "2026-12-15",
+      "as_of": "2026-12-15",
+      "last_trade_date": "2026-12-15",
+      "last_realized_pnl_points": -204.0
     },
     "lu": {
       "status": "flat",
-      "last_checked_date": "2026-12-14",
-      "as_of": "2026-12-14",
-      "last_trade_date": "2026-12-14",
-      "last_realized_pnl_points": 23.0
+      "last_checked_date": "2026-12-15",
+      "as_of": "2026-12-15",
+      "last_trade_date": "2026-12-15",
+      "last_realized_pnl_points": 121.0
     },
     "re": {
       "status": "flat",
-      "last_checked_date": "2026-12-14",
-      "as_of": "2026-12-14",
-      "last_trade_date": "2026-12-14",
-      "last_realized_pnl_points": 9.0
+      "last_checked_date": "2026-12-15",
+      "as_of": "2026-12-15",
+      "last_trade_date": "2026-12-15",
+      "last_realized_pnl_points": 47.0
     }
   },
-  "last_run": "2026-12-14"
+  "last_run": "2026-12-15"
 }
