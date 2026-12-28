@@ -1,6 +1,6 @@
 {
   "start_date": "2026-09-30",
-  "last_run": "2026-12-24",
+  "last_run": "2026-12-28",
   "strategies": {
     "low_vol_buyhold": {
       "kind": "swing",
@@ -15,7 +15,7 @@
       "last_realized_pnl_points": null,
       "last_trade_date": null,
       "note": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     "calendar_spread": {
       "kind": "swing",
@@ -30,7 +30,7 @@
       "last_realized_pnl_points": -0.0,
       "last_trade_date": null,
       "note": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     "og": {
       "kind": "intraday",
@@ -42,10 +42,10 @@
       "sim_entry_date": null,
       "sim_entry_price": null,
       "unrealized_pnl_points": null,
-      "last_realized_pnl_points": 8.0,
-      "last_trade_date": "2026-12-24",
+      "last_realized_pnl_points": -141.0,
+      "last_trade_date": "2026-12-28",
       "note": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     "lu": {
       "kind": "intraday",
@@ -57,10 +57,10 @@
       "sim_entry_date": null,
       "sim_entry_price": null,
       "unrealized_pnl_points": null,
-      "last_realized_pnl_points": -184.0,
-      "last_trade_date": "2026-12-24",
+      "last_realized_pnl_points": 111.0,
+      "last_trade_date": "2026-12-28",
       "note": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     "re": {
       "kind": "intraday",
@@ -75,7 +75,7 @@
       "last_realized_pnl_points": 47.0,
       "last_trade_date": "2026-12-15",
       "note": "今天符合高波動體制且12:30-13:00有K棒訊號，但量能濾網未通過(vol_ratio_lag1<1.099965)，不進場",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     }
   },
   "log": [
@@ -1755,6 +1755,32 @@
       "real_exit_date": "2026-12-24",
       "realized_pnl_points": -184.0,
       "note": "午盤放空觸發"
+    },
+    {
+      "sim_date": "2026-12-28",
+      "strategy_id": "og",
+      "event": "trade",
+      "direction": "long",
+      "sim_entry_price": 37966.0,
+      "sim_exit_price": 37825.0,
+      "sim_entry_date": "2026-12-28",
+      "real_entry_date": "2026-12-28",
+      "real_exit_date": "2026-12-28",
+      "realized_pnl_points": -141.0,
+      "note": "開盤上衝觸發"
+    },
+    {
+      "sim_date": "2026-12-28",
+      "strategy_id": "lu",
+      "event": "trade",
+      "direction": "short",
+      "sim_entry_price": 38180.0,
+      "sim_exit_price": 38069.0,
+      "sim_entry_date": "2026-12-28",
+      "real_entry_date": "2026-12-28",
+      "real_exit_date": "2026-12-28",
+      "realized_pnl_points": 111.0,
+      "note": "午盤放空觸發"
     }
   ],
   "equity": [
@@ -2081,6 +2107,12 @@
       "realized": -171450.0,
       "unrealized": 0.0,
       "total": -171450.0
+    },
+    {
+      "date": "2026-12-28",
+      "realized": -172950.0,
+      "unrealized": 0.0,
+      "total": -172950.0
     }
   ],
   "margin": {
@@ -2094,11 +2126,11 @@
     "theoretical_max_lots": 3,
     "theoretical_max_margin": 525750,
     "low_vol_risk": {
-      "reference_price": 38287.0,
-      "stop_points": 3063.0,
-      "stop_amount": 153148.0,
-      "buffer_ratio": 3.76,
-      "recommended_capital_per_lot": 287648.0,
+      "reference_price": 37983.0,
+      "stop_points": 3038.6,
+      "stop_amount": 151932.0,
+      "buffer_ratio": 3.73,
+      "recommended_capital_per_lot": 286432.0,
       "is_live_position": false
     }
   }
